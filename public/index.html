@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TicTacNet Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎮 TicTacNet</h1>
+
+  <input type="text" id="playerName" placeholder="Enter your name">
+  <button onclick="joinGame()">Join Game</button>
+
+  <h2 id="status">Waiting for players...</h2>
+
+  <div id="board" class="board"></div>
+
+  <button onclick="restartGame()">Restart</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
